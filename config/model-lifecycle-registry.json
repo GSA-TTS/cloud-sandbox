@@ -1,0 +1,837 @@
+{
+  "schema_version": "v1",
+  "last_updated": "2026-12-11T00:00:00Z",
+  "harness": {
+    "name": "pi",
+    "version": "0.85.1",
+    "package": "@earendil-works/pi-coding-agent"
+  },
+  "policy": {
+    "exclude_statuses_from_defaults": [
+      "retired",
+      "unsupported_surface"
+    ],
+    "auto_alias_deprecated": true,
+    "gemini_exclude_patterns": [
+      "-tts$",
+      "-tts-",
+      "^lyria-",
+      "-transcribe",
+      "^gemini-nano-banana-3$",
+      "^gemini-omni-",
+      "^deep-research-",
+      "computer-use",
+      "^antigravity-",
+      "^gemini-2\\.5-flash-image$"
+    ]
+  },
+  "providers": {
+    "amazon-bedrock": {
+      "broker_offering": "csb-aws-bedrock",
+      "provider_family": "aws_bedrock_identity",
+      "allowed_endpoint_prefixes": [
+        "us.",
+        "global."
+      ],
+      "excluded_endpoint_prefixes": [
+        "eu.",
+        "apac.",
+        "au.",
+        "jp.",
+        "ca.",
+        "in.",
+        "us-gov."
+      ],
+      "inference_profile_aliases": {
+        "amazon.ergo-1.0": "us.amazon.ergo-1.0",
+        "amazon.nova-2-lite-v1:0": "us.amazon.nova-2-lite-v1:0",
+        "anthropic.claude-fable-5": "us.anthropic.claude-fable-5",
+        "anthropic.claude-fable-5-1": "us.anthropic.claude-fable-5-1",
+        "anthropic.claude-fable-5-2": "us.anthropic.claude-fable-5-2",
+        "anthropic.claude-haiku-4-5-20251001-v1:0": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+        "anthropic.claude-haiku-5-5": "us.anthropic.claude-haiku-5-5",
+        "anthropic.claude-opus-4-1-20250805-v1:0": "us.anthropic.claude-opus-4-1-20250805-v1:0",
+        "anthropic.claude-opus-4-5-20251101-v1:0": "us.anthropic.claude-opus-4-5-20251101-v1:0",
+        "anthropic.claude-opus-4-6-v1": "us.anthropic.claude-opus-4-6-v1",
+        "anthropic.claude-opus-4-7": "us.anthropic.claude-opus-4-7",
+        "anthropic.claude-opus-4-8": "us.anthropic.claude-opus-4-8",
+        "anthropic.claude-opus-5": "us.anthropic.claude-opus-5",
+        "anthropic.claude-opus-5-5": "us.anthropic.claude-opus-5-5",
+        "anthropic.claude-sonnet-4-5-20250929-v1:0": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
+        "anthropic.claude-sonnet-4-6": "us.anthropic.claude-sonnet-4-6",
+        "anthropic.claude-sonnet-5": "us.anthropic.claude-sonnet-5",
+        "anthropic.claude-sonnet-5-5": "us.anthropic.claude-sonnet-5-5",
+        "deepseek.r1-v1:0": "deepseek.v3.2",
+        "openai.gpt-5.6-luna": "global.openai.gpt-5.6-luna",
+        "openai.gpt-5.6-sol": "global.openai.gpt-5.6-sol",
+        "openai.gpt-5.6-terra": "global.openai.gpt-5.6-terra"
+      },
+      "pi_compat_overrides": {
+        "us.anthropic.claude-opus-4-1-20250805-v1:0": {
+          "reasoning": false
+        },
+        "anthropic.claude-opus-4-1-20250805-v1:0": {
+          "reasoning": false
+        }
+      },
+      "custom_models": [
+        {
+          "id": "us.amazon.ergo-1.0",
+          "name": "US Amazon Ergo 1.0",
+          "api": "bedrock-converse-stream",
+          "provider": "amazon-bedrock",
+          "baseUrl": "https://bedrock-runtime.us-east-1.amazonaws.com",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 200000,
+          "maxTokens": 32768,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "global.amazon.ergo-1.0",
+          "name": "Global Amazon Ergo 1.0",
+          "api": "bedrock-converse-stream",
+          "provider": "amazon-bedrock",
+          "baseUrl": "https://bedrock-runtime.us-east-1.amazonaws.com",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 200000,
+          "maxTokens": 32768,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "us.amazon.nova-2-lite-v1:0",
+          "name": "US Amazon Nova 2 Lite",
+          "api": "bedrock-converse-stream",
+          "provider": "amazon-bedrock",
+          "baseUrl": "https://bedrock-runtime.us-east-1.amazonaws.com",
+          "reasoning": false,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1000000,
+          "maxTokens": 65535,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "global.amazon.nova-2-lite-v1:0",
+          "name": "Global Amazon Nova 2 Lite",
+          "api": "bedrock-converse-stream",
+          "provider": "amazon-bedrock",
+          "baseUrl": "https://bedrock-runtime.us-east-1.amazonaws.com",
+          "reasoning": false,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1000000,
+          "maxTokens": 65535,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "us.anthropic.claude-fable-5-2",
+          "name": "US Anthropic Claude Fable 5.2",
+          "api": "bedrock-converse-stream",
+          "provider": "amazon-bedrock",
+          "baseUrl": "https://bedrock-runtime.us-east-1.amazonaws.com",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1000000,
+          "maxTokens": 128000,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "global.anthropic.claude-fable-5-2",
+          "name": "Global Anthropic Claude Fable 5.2",
+          "api": "bedrock-converse-stream",
+          "provider": "amazon-bedrock",
+          "baseUrl": "https://bedrock-runtime.us-east-1.amazonaws.com",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1000000,
+          "maxTokens": 128000,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "us.openai.gpt-6.2-sol",
+          "name": "US OpenAI GPT-6.2 Sol",
+          "api": "bedrock-converse-stream",
+          "provider": "amazon-bedrock",
+          "baseUrl": "https://bedrock-runtime.us-east-1.amazonaws.com",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 272000,
+          "maxTokens": 65536,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "global.openai.gpt-6.2-sol",
+          "name": "Global OpenAI GPT-6.2 Sol",
+          "api": "bedrock-converse-stream",
+          "provider": "amazon-bedrock",
+          "baseUrl": "https://bedrock-runtime.us-east-1.amazonaws.com",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 272000,
+          "maxTokens": 65536,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "us.openai.gpt-6.2-astra",
+          "name": "US OpenAI GPT-6.2 Astra",
+          "api": "bedrock-converse-stream",
+          "provider": "amazon-bedrock",
+          "baseUrl": "https://bedrock-runtime.us-east-1.amazonaws.com",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 272000,
+          "maxTokens": 65536,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "global.openai.gpt-6.2-astra",
+          "name": "Global OpenAI GPT-6.2 Astra",
+          "api": "bedrock-converse-stream",
+          "provider": "amazon-bedrock",
+          "baseUrl": "https://bedrock-runtime.us-east-1.amazonaws.com",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 272000,
+          "maxTokens": 65536,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "us.openai.gpt-6.1-terra",
+          "name": "US OpenAI GPT-6.1 Terra",
+          "api": "bedrock-converse-stream",
+          "provider": "amazon-bedrock",
+          "baseUrl": "https://bedrock-runtime.us-east-1.amazonaws.com",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 272000,
+          "maxTokens": 65536,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "global.openai.gpt-6.1-terra",
+          "name": "Global OpenAI GPT-6.1 Terra",
+          "api": "bedrock-converse-stream",
+          "provider": "amazon-bedrock",
+          "baseUrl": "https://bedrock-runtime.us-east-1.amazonaws.com",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 272000,
+          "maxTokens": 65536,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "us.moonshotai.kimi-k3.1",
+          "name": "US Moonshot AI Kimi K3.1",
+          "api": "bedrock-converse-stream",
+          "provider": "amazon-bedrock",
+          "baseUrl": "https://bedrock-runtime.us-east-1.amazonaws.com",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 262144,
+          "maxTokens": 32768,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "global.moonshotai.kimi-k3.1",
+          "name": "Global Moonshot AI Kimi K3.1",
+          "api": "bedrock-converse-stream",
+          "provider": "amazon-bedrock",
+          "baseUrl": "https://bedrock-runtime.us-east-1.amazonaws.com",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 262144,
+          "maxTokens": 32768,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "us.zai.glm-5.4",
+          "name": "US Z.AI GLM 5.4",
+          "api": "bedrock-converse-stream",
+          "provider": "amazon-bedrock",
+          "baseUrl": "https://bedrock-runtime.us-east-1.amazonaws.com",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 200000,
+          "maxTokens": 32768,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "global.zai.glm-5.4",
+          "name": "Global Z.AI GLM 5.4",
+          "api": "bedrock-converse-stream",
+          "provider": "amazon-bedrock",
+          "baseUrl": "https://bedrock-runtime.us-east-1.amazonaws.com",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 200000,
+          "maxTokens": 32768,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        }
+      ],
+      "curated_defaults": [
+        "us.amazon.ergo-1.0",
+        "global.amazon.ergo-1.0",
+        "us.amazon.nova-2-lite-v1:0",
+        "global.amazon.nova-2-lite-v1:0",
+        "us.anthropic.claude-opus-5",
+        "us.anthropic.claude-sonnet-5",
+        "us.anthropic.claude-opus-4-8",
+        "us.anthropic.claude-opus-4-7",
+        "us.anthropic.claude-opus-4-6-v1",
+        "us.anthropic.claude-opus-4-5-20251101-v1:0",
+        "us.anthropic.claude-opus-4-1-20250805-v1:0",
+        "us.anthropic.claude-sonnet-4-6",
+        "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
+        "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+        "us.anthropic.claude-fable-5-2",
+        "us.anthropic.claude-fable-5-1",
+        "us.anthropic.claude-fable-5",
+        "deepseek.v3.2",
+        "deepseek.v3-v1:0",
+        "amazon.nova-pro-v1:0",
+        "amazon.nova-lite-v1:0",
+        "amazon.nova-micro-v1:0",
+        "google.gemma-3-27b-it",
+        "google.gemma-3-4b-it",
+        "minimax.minimax-m2.5",
+        "minimax.minimax-m2.1",
+        "minimax.minimax-m2",
+        "mistral.mistral-large-3-675b-instruct",
+        "mistral.devstral-2-123b",
+        "mistral.magistral-small-2509",
+        "mistral.pixtral-large-2502-v1:0",
+        "mistral.ministral-3-14b-instruct",
+        "mistral.ministral-3-8b-instruct",
+        "mistral.ministral-3-3b-instruct",
+        "mistral.voxtral-small-24b-2507",
+        "mistral.voxtral-mini-3b-2507",
+        "us.moonshotai.kimi-k3.1",
+        "global.moonshotai.kimi-k3.1",
+        "moonshotai.kimi-k2.5",
+        "moonshot.kimi-k2-thinking",
+        "nvidia.nemotron-super-3-120b",
+        "nvidia.nemotron-nano-3-30b",
+        "nvidia.nemotron-nano-12b-v2",
+        "nvidia.nemotron-nano-9b-v2",
+        "us.openai.gpt-6.2-sol",
+        "global.openai.gpt-6.2-sol",
+        "us.openai.gpt-6.2-astra",
+        "global.openai.gpt-6.2-astra",
+        "us.openai.gpt-6.1-terra",
+        "global.openai.gpt-6.1-terra",
+        "global.openai.gpt-5.6-luna",
+        "global.openai.gpt-5.6-sol",
+        "global.openai.gpt-5.6-terra",
+        "openai.gpt-5.5",
+        "openai.gpt-5.4",
+        "openai.gpt-oss-120b-1:0",
+        "openai.gpt-oss-20b-1:0",
+        "openai.gpt-oss-safeguard-120b",
+        "openai.gpt-oss-safeguard-20b",
+        "qwen.qwen3-coder-next",
+        "qwen.qwen3-coder-480b-a35b-v1:0",
+        "qwen.qwen3-coder-30b-a3b-v1:0",
+        "qwen.qwen3-next-80b-a3b",
+        "qwen.qwen3-235b-a22b-2507-v1:0",
+        "qwen.qwen3-vl-235b-a22b",
+        "qwen.qwen3-32b-v1:0",
+        "us.zai.glm-5.4",
+        "global.zai.glm-5.4",
+        "zai.glm-5",
+        "zai.glm-4.7",
+        "zai.glm-4.7-flash"
+      ],
+      "models": {
+        "openai.gpt-6-astra": {
+          "status": "retired",
+          "replacement_model_id": "global.openai.gpt-5.6-sol",
+          "reason": "Removed from Pi 0.85.1 built-in amazon-bedrock catalog"
+        },
+        "deepseek.r1-v1:0": {
+          "status": "unsupported_surface",
+          "replacement_model_id": "deepseek.v3.2",
+          "reason": "Does not support tool use in Bedrock Converse streaming mode"
+        },
+        "us.deepseek.r1-v1:0": {
+          "status": "unsupported_surface",
+          "replacement_model_id": "deepseek.v3.2",
+          "reason": "Does not support tool use in Bedrock Converse streaming mode"
+        },
+        "meta.llama3-1-70b-instruct-v1:0": {
+          "status": "unsupported_surface",
+          "replacement_model_id": "us.anthropic.claude-sonnet-4-6",
+          "reason": "Llama models on Bedrock Converse do not support tool use in streaming mode"
+        },
+        "meta.llama3-1-8b-instruct-v1:0": {
+          "status": "unsupported_surface",
+          "replacement_model_id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+          "reason": "Llama models on Bedrock Converse do not support tool use in streaming mode"
+        },
+        "meta.llama3-3-70b-instruct-v1:0": {
+          "status": "unsupported_surface",
+          "replacement_model_id": "us.anthropic.claude-sonnet-4-6",
+          "reason": "Llama models on Bedrock Converse do not support tool use in streaming mode"
+        },
+        "meta.llama4-maverick-17b-instruct-v1:0": {
+          "status": "unsupported_surface",
+          "replacement_model_id": "us.anthropic.claude-sonnet-4-6",
+          "reason": "Llama 4 models on Bedrock Converse do not support tool use in streaming mode"
+        },
+        "meta.llama4-scout-17b-instruct-v1:0": {
+          "status": "unsupported_surface",
+          "replacement_model_id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+          "reason": "Llama 4 models on Bedrock Converse do not support tool use in streaming mode"
+        },
+        "us.meta.llama4-maverick-17b-instruct-v1:0": {
+          "status": "unsupported_surface",
+          "replacement_model_id": "us.anthropic.claude-sonnet-4-6",
+          "reason": "Llama 4 models on Bedrock Converse do not support tool use in streaming mode"
+        },
+        "us.meta.llama4-scout-17b-instruct-v1:0": {
+          "status": "unsupported_surface",
+          "replacement_model_id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+          "reason": "Llama 4 models on Bedrock Converse do not support tool use in streaming mode"
+        },
+        "writer.palmyra-x4-v1:0": {
+          "status": "unsupported_surface",
+          "replacement_model_id": "us.anthropic.claude-sonnet-4-6",
+          "reason": "On-demand invocation unsupported without dedicated inference profile"
+        },
+        "writer.palmyra-x5-v1:0": {
+          "status": "unsupported_surface",
+          "replacement_model_id": "us.anthropic.claude-sonnet-4-6",
+          "reason": "On-demand invocation unsupported without dedicated inference profile"
+        },
+        "xai.grok-4.6": {
+          "status": "unsupported_surface",
+          "replacement_model_id": "us.anthropic.claude-opus-4-6-v1",
+          "reason": "On-demand invocation unsupported without inference profile"
+        }
+      }
+    },
+    "google-vertex": {
+      "broker_offering": "csb-google-vertex-ai",
+      "provider_family": "google_vertex_identity",
+      "default_location": "global",
+      "curated_defaults": [
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-lite",
+        "gemini-2.5-pro",
+        "gemini-3-flash-preview",
+        "gemini-3.1-flash-lite",
+        "gemini-3.1-pro-preview",
+        "gemini-3.1-pro-preview-customtools",
+        "gemini-3.5-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-3.7-flash",
+        "gemini-3.8-flash",
+        "gemini-4-argon"
+      ],
+      "custom_models": [
+        {
+          "id": "gemini-3.1-pro-preview-customtools",
+          "name": "Gemini 3.1 Pro Preview Custom Tools",
+          "api": "google-vertex",
+          "provider": "google-vertex",
+          "baseUrl": "https://{location}-aiplatform.googleapis.com",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "gemini-3.5-flash",
+          "name": "Gemini 3.5 Flash",
+          "api": "google-vertex",
+          "provider": "google-vertex",
+          "baseUrl": "https://{location}-aiplatform.googleapis.com",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "gemini-3.5-flash-lite",
+          "name": "Gemini 3.5 Flash Lite",
+          "api": "google-vertex",
+          "provider": "google-vertex",
+          "baseUrl": "https://{location}-aiplatform.googleapis.com",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "gemini-3.7-flash",
+          "name": "Gemini 3.7 Flash",
+          "api": "google-vertex",
+          "provider": "google-vertex",
+          "baseUrl": "https://{location}-aiplatform.googleapis.com",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "gemini-3.8-flash",
+          "name": "Gemini 3.8 Flash",
+          "api": "google-vertex",
+          "provider": "google-vertex",
+          "baseUrl": "https://{location}-aiplatform.googleapis.com",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "gemini-4-argon",
+          "name": "Gemini 4 Argon",
+          "api": "google-vertex",
+          "provider": "google-vertex",
+          "baseUrl": "https://{location}-aiplatform.googleapis.com",
+          "reasoning": false,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        }
+      ],
+      "pi_compat_overrides": {
+        "gemini-2.5-flash-lite": {
+          "maxTokens": 65535
+        },
+        "gemini-4-argon": {
+          "reasoning": false
+        }
+      },
+      "models": {
+        "gemini-2.0-flash-001": {
+          "status": "retired",
+          "replacement_model_id": "gemini-2.5-flash",
+          "reason": "Retired from Pi 0.85.1 built-in google-vertex catalog; replaced by gemini-2.5-flash"
+        },
+        "gemini-3.1-flash": {
+          "status": "deprecated",
+          "replacement_model_id": "gemini-3.5-flash",
+          "reason": "Replaced by gemini-3.5-flash / gemini-3.1-flash-lite in Pi 0.85.1 google-vertex catalog"
+        },
+        "gemini-3.1-flash-lite-preview": {
+          "status": "deprecated",
+          "replacement_model_id": "gemini-3.1-flash-lite",
+          "reason": "Promoted to GA gemini-3.1-flash-lite in Pi 0.85.1"
+        },
+        "gemini-3-pro-image-preview": {
+          "status": "unsupported_surface",
+          "replacement_model_id": "gemini-2.5-pro",
+          "reason": "Available on google_gemini_key (sandbox-gemini), not listed in Pi built-in google-vertex"
+        },
+        "gemini-3.6-flash": {
+          "status": "unsupported_surface",
+          "replacement_model_id": "gemini-3.7-flash",
+          "reason": "Not published on Vertex AI in tts-datagov (available via sandbox-gemini)"
+        },
+        "gemini-flash-latest": {
+          "status": "unsupported_surface",
+          "replacement_model_id": "gemini-3.8-flash",
+          "reason": "Alias not published on Vertex AI endpoint (available via sandbox-gemini)"
+        },
+        "gemini-flash-lite-latest": {
+          "status": "unsupported_surface",
+          "replacement_model_id": "gemini-3.5-flash-lite",
+          "reason": "Alias not published on Vertex AI endpoint (available via sandbox-gemini)"
+        },
+        "claude-haiku-4-5@20251001": {
+          "status": "unsupported_surface",
+          "reason": "Anthropic partner models not enabled in tts-datagov Vertex project"
+        },
+        "claude-opus-4-5@20251101": {
+          "status": "unsupported_surface",
+          "reason": "Anthropic partner models not enabled in tts-datagov Vertex project"
+        },
+        "claude-opus-4-6": {
+          "status": "unsupported_surface",
+          "reason": "Anthropic partner models not enabled in tts-datagov Vertex project"
+        },
+        "claude-sonnet-4-5@20250929": {
+          "status": "unsupported_surface",
+          "reason": "Anthropic partner models not enabled in tts-datagov Vertex project"
+        },
+        "claude-sonnet-4-6": {
+          "status": "unsupported_surface",
+          "reason": "Anthropic partner models not enabled in tts-datagov Vertex project"
+        }
+      }
+    },
+    "sandbox-gemini": {
+      "broker_offering": "csb-google-gemini",
+      "provider_family": "google_gemini_key",
+      "curated_defaults": [
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-lite",
+        "gemini-2.5-pro",
+        "gemini-3-flash-preview",
+        "gemini-3-pro-image",
+        "gemini-3-pro-image-preview",
+        "gemini-3.1-flash-image",
+        "gemini-3.1-flash-image-preview",
+        "gemini-3.1-flash-lite",
+        "gemini-3.1-flash-lite-image",
+        "gemini-3.1-flash-lite-preview",
+        "gemini-3.1-pro-preview",
+        "gemini-3.1-pro-preview-customtools",
+        "gemini-3.5-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-3.6-flash",
+        "gemini-3.7-flash",
+        "gemini-3.8-flash",
+        "gemini-flash-latest",
+        "gemini-flash-lite-latest",
+        "gemini-pro-latest",
+        "gemini-robotics-er-2-preview",
+        "gemma-4-26b-a4b-it",
+        "gemma-4-31b-it",
+        "nano-banana-pro-preview"
+      ],
+      "models": {
+        "gemini-2.0-flash-lite": {
+          "status": "retired",
+          "replacement_model_id": "gemini-2.5-flash-lite",
+          "reason": "Superseded by gemini-2.5-flash-lite and gemini-3.1-flash-lite"
+        },
+        "gemini-robotics-er-1.6-preview": {
+          "status": "deprecated",
+          "replacement_model_id": "gemini-robotics-er-2-preview",
+          "reason": "Upgraded to gemini-robotics-er-2-preview"
+        }
+      }
+    },
+    "sandbox-azure-openai": {
+      "broker_offering": "csb-azure-openai",
+      "provider_family": "azure_openai_key",
+      "curated_defaults": [
+        "gpt-5-4",
+        "gpt-5-4-mini",
+        "gpt-5-5",
+        "gpt-5-3-codex"
+      ],
+      "models": {
+        "gpt-5-3-codex": {
+          "status": "active",
+          "api_surface": "openai-responses",
+          "reason": "Codex deployments require Responses API rather than Chat Completions"
+        },
+        "gpt-5-4": {
+          "status": "active",
+          "api_surface": "openai-completions"
+        },
+        "gpt-5-4-mini": {
+          "status": "active",
+          "api_surface": "openai-completions"
+        },
+        "gpt-5-5": {
+          "status": "active",
+          "api_surface": "openai-completions"
+        }
+      },
+      "pi_compat_overrides": {
+        "gpt-5-3-codex": {
+          "api": "openai-responses"
+        }
+      }
+    },
+    "sandbox-foundry": {
+      "broker_offering": "csb-azure-foundry",
+      "provider_family": "azure_foundry_identity",
+      "curated_defaults": [
+        "gpt-5-4-mini"
+      ],
+      "models": {
+        "text-embedding-3-small": {
+          "status": "unsupported_surface",
+          "api_surface": "embeddings",
+          "replacement_model_id": "gpt-5-4-mini",
+          "reason": "Embedding-only deployment; cannot serve chat/agent requests in Pi"
+        },
+        "gpt-5-4-mini": {
+          "status": "active",
+          "api_surface": "openai-completions"
+        }
+      }
+    }
+  }
+}
