@@ -70,7 +70,7 @@ importers:
         version: 5.16.0(@types/react@19.2.14)(gatsby@5.16.1(babel-eslint@10.1.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1))(clean-css@5.3.3)(csso@4.2.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@6.0.2))(graphql@16.13.2)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       gatsby-transformer-json:
         specifier: latest
-        version: 5.16.0(gatsby@5.16.1(babel-eslint@10.1.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1))(clean-css@5.3.3)(csso@4.2.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@6.0.2))
+        version: 5.16.1(gatsby@5.16.1(babel-eslint@10.1.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1))(clean-css@5.3.3)(csso@4.2.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@6.0.2))
       gatsby-transformer-remark:
         specifier: ^6.16.0
         version: 6.16.0(gatsby@5.16.1(babel-eslint@10.1.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1))(clean-css@5.3.3)(csso@4.2.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@6.0.2))(supports-color@8.1.1)
@@ -82,7 +82,7 @@ importers:
         version: 1.2.1(prop-types@15.8.1)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       js-yaml:
         specifier: latest
-        version: 5.5.0
+        version: 5.6.1
       opencode-ai:
         specifier: ^1.15.3
         version: 1.15.3
@@ -2627,8 +2627,8 @@ packages:
     resolution: {integrity: sha512-zBQouZixDTbo3jMGqHKyePxYxr1e5W8UdTmBQ7sNtaA9M2bE32daxxPLS/jojhKOHxQ7LWwPjfiwf/fhaJWzlg==}
     engines: {node: '>=4'}
 
-  axios@1.21.1:
-    resolution: {integrity: sha512-6eI5Q/Y4u/Um9dDlsRoq5pY2rxnUTv+L4PpLitnbk/i4jb3MxLZ5CsN5Ih3IysbeRYK4pR+P7qfMsOQl9fwwFQ==}
+  axios@1.23.0:
+    resolution: {integrity: sha512-S/cGPf+AbgUwF3JU0/oGMEcYCKIcO7srHhHN+Y72g1cP/3pk/S0a7jF8plEXjc+d4QxmTshmK3m7tvSYnEYuCQ==}
 
   axobject-query@4.1.0:
     resolution: {integrity: sha512-qIj0G9wZbMGNLjLmg1PT6v2mE9AH2zlnADJD/2tC6E00hgmhUOfEB6greHPAfLRSufHqROIUTkw6E+M3lH0PTQ==}
@@ -4726,8 +4726,8 @@ packages:
     peerDependencies:
       gatsby: ^5.0.0-next
 
-  gatsby-transformer-json@5.16.0:
-    resolution: {integrity: sha512-CccjD7w7rNtChl2WhulMKEKrMawhP+yk2M3Pl9wP5m/o9hD1uey91L1U8mzryzxyV2A+Tp2H3/AgxuXp9NE7GQ==}
+  gatsby-transformer-json@5.16.1:
+    resolution: {integrity: sha512-/Ck5F98BLX7jQLwLs1JRojVd+N2EFtlB4l3gqZq3SqiIPwQab4vfbY2TB7PQLT3W4mDJ2dETveCkZDr5MAGQEQ==}
     engines: {node: '>=18.0.0 <26'}
     peerDependencies:
       gatsby: ^5.0.0-next
@@ -5573,8 +5573,8 @@ packages:
     resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
     hasBin: true
 
-  js-yaml@5.5.0:
-    resolution: {integrity: sha512-paNr4LFIFPjeeSmwNYdrb8FafLLG/Cr2Af3GjbsHJ5CxIjH4r0c2emlmRdAtpPAieP1gRVzk6buBbVP5gBMGAg==}
+  js-yaml@5.6.1:
+    resolution: {integrity: sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw==}
     hasBin: true
 
   jsesc@3.1.0:
@@ -6986,10 +6986,6 @@ packages:
   proxy-addr@2.0.8:
     resolution: {integrity: sha512-5nnx0yGyVUcY6t9RnWcARWtwT9F1D8O9rt08htPvnd49W1IgZtmLkhu9WfMzQj1cFxjHIO6connUNVW5k7AVyQ==}
     engines: {node: '>= 0.10'}
-
-  proxy-from-env@2.1.0:
-    resolution: {integrity: sha512-cJ+oHTW1VAEa8cJslgmUZrc+sjRKgAKl3Zyse6+PV38hZe/V6Z14TbCuXcan9F9ghlz4QrFr2c92TNF82UkYHA==}
-    engines: {node: '>=10'}
 
   pseudomap@1.0.2:
     resolution: {integrity: sha512-b/YwNhb8lk1Zz2+bXXpS/LK9OisiZZ1SNsSLxN1x2OXVEhW2Ckr/7mWE5vrC1ZTiJlD9g19jWszTmJsB+oEpFQ==}
@@ -11989,12 +11985,11 @@ snapshots:
 
   axe-core@4.11.3: {}
 
-  axios@1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1):
+  axios@1.23.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
       follow-redirects: 1.16.3(debug@4.4.3(supports-color@8.1.1))
       form-data: 4.0.6
       https-proxy-agent: 5.0.1(supports-color@8.1.1)
-      proxy-from-env: 2.1.0
     transitivePeerDependencies:
       - debug
       - supports-color
@@ -15020,7 +15015,7 @@ snapshots:
       - react-dom
       - subscriptions-transport-ws
 
-  gatsby-transformer-json@5.16.0(gatsby@5.16.1(babel-eslint@10.1.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1))(clean-css@5.3.3)(csso@4.2.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@6.0.2)):
+  gatsby-transformer-json@5.16.1(gatsby@5.16.1(babel-eslint@10.1.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1))(clean-css@5.3.3)(csso@4.2.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@6.0.2)):
     dependencies:
       '@babel/runtime': 7.29.2
       bluebird: 3.7.2
@@ -15118,7 +15113,7 @@ snapshots:
       address: 1.2.2
       anser: 2.3.5
       autoprefixer: 10.5.0(postcss@8.5.9)
-      axios: 1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      axios: 1.23.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       babel-jsx-utils: 1.1.0
       babel-loader: 8.4.1(@babel/core@7.29.0(supports-color@8.1.1))(webpack@5.98.0)
       babel-plugin-add-module-exports: 1.0.4
@@ -16182,7 +16177,7 @@ snapshots:
     dependencies:
       argparse: 2.0.1
 
-  js-yaml@5.5.0:
+  js-yaml@5.6.1:
     dependencies:
       argparse: 3.0.4
 
@@ -17815,8 +17810,6 @@ snapshots:
     dependencies:
       forwarded: 0.2.0
       ipaddr.js: 1.9.1
-
-  proxy-from-env@2.1.0: {}
 
   pseudomap@1.0.2: {}
 
