@@ -70,7 +70,7 @@ importers:
         version: 5.16.0(@types/react@19.2.14)(gatsby@5.16.1(babel-eslint@10.1.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1))(clean-css@5.3.3)(csso@4.2.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@6.0.2))(graphql@16.13.2)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       gatsby-transformer-json:
         specifier: latest
-        version: 5.16.0(gatsby@5.16.1(babel-eslint@10.1.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1))(clean-css@5.3.3)(csso@4.2.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@6.0.2))
+        version: 5.16.1(gatsby@5.16.1(babel-eslint@10.1.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1))(clean-css@5.3.3)(csso@4.2.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@6.0.2))
       gatsby-transformer-remark:
         specifier: ^6.16.0
         version: 6.16.0(gatsby@5.16.1(babel-eslint@10.1.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1))(clean-css@5.3.3)(csso@4.2.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@6.0.2))(supports-color@8.1.1)
@@ -82,7 +82,7 @@ importers:
         version: 1.2.1(prop-types@15.8.1)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       js-yaml:
         specifier: latest
-        version: 5.5.0
+        version: 5.6.2
       opencode-ai:
         specifier: ^1.15.3
         version: 1.15.3
@@ -4726,8 +4726,8 @@ packages:
     peerDependencies:
       gatsby: ^5.0.0-next
 
-  gatsby-transformer-json@5.16.0:
-    resolution: {integrity: sha512-CccjD7w7rNtChl2WhulMKEKrMawhP+yk2M3Pl9wP5m/o9hD1uey91L1U8mzryzxyV2A+Tp2H3/AgxuXp9NE7GQ==}
+  gatsby-transformer-json@5.16.1:
+    resolution: {integrity: sha512-/Ck5F98BLX7jQLwLs1JRojVd+N2EFtlB4l3gqZq3SqiIPwQab4vfbY2TB7PQLT3W4mDJ2dETveCkZDr5MAGQEQ==}
     engines: {node: '>=18.0.0 <26'}
     peerDependencies:
       gatsby: ^5.0.0-next
@@ -5573,8 +5573,8 @@ packages:
     resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
     hasBin: true
 
-  js-yaml@5.5.0:
-    resolution: {integrity: sha512-paNr4LFIFPjeeSmwNYdrb8FafLLG/Cr2Af3GjbsHJ5CxIjH4r0c2emlmRdAtpPAieP1gRVzk6buBbVP5gBMGAg==}
+  js-yaml@5.6.2:
+    resolution: {integrity: sha512-sdRI1lX9CcF2TGbGBgpzy7A4+IBwOKVtasPmXuU/L/vrW2IJABgSUpsZu0+N1OoSSsIgarWLaFCR7VvqQv2/5w==}
     hasBin: true
 
   jsesc@3.1.0:
@@ -8427,8 +8427,8 @@ packages:
   typography@0.16.24:
     resolution: {integrity: sha512-o5jNctzGoJm2XgdqivJdpkF6lQkcQo8v1biMGY+rLSpBHhpCKdQv5em9S3R6igApxVYtbhNBJbV95vK9oPwRKQ==}
 
-  ua-parser-js@1.0.41:
-    resolution: {integrity: sha512-LbBDqdIC5s8iROCUjMbW1f5dJQTEFB1+KO9ogbvlb3nm9n4YHa5p4KTvFPWvh2Hs8gZMBuiB1/8+pdfe/tDPug==}
+  ua-parser-js@1.0.42:
+    resolution: {integrity: sha512-aJEnHmvqbgJ9BB5LNNApWxdALWqKVLqCJI5hYeDTO63gGhcHbS9dPcn77WoaFE6vkXTX/5P21yuM/G39p3r4Pg==}
     hasBin: true
 
   unbox-primitive@1.1.0:
@@ -14508,7 +14508,7 @@ snapshots:
       object-assign: 4.1.1
       promise: 7.3.1
       setimmediate: 1.0.5
-      ua-parser-js: 1.0.41
+      ua-parser-js: 1.0.42
     transitivePeerDependencies:
       - encoding
 
@@ -15020,7 +15020,7 @@ snapshots:
       - react-dom
       - subscriptions-transport-ws
 
-  gatsby-transformer-json@5.16.0(gatsby@5.16.1(babel-eslint@10.1.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1))(clean-css@5.3.3)(csso@4.2.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@6.0.2)):
+  gatsby-transformer-json@5.16.1(gatsby@5.16.1(babel-eslint@10.1.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1))(clean-css@5.3.3)(csso@4.2.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@6.0.2)):
     dependencies:
       '@babel/runtime': 7.29.2
       bluebird: 3.7.2
@@ -16182,7 +16182,7 @@ snapshots:
     dependencies:
       argparse: 2.0.1
 
-  js-yaml@5.5.0:
+  js-yaml@5.6.2:
     dependencies:
       argparse: 3.0.4
 
@@ -19625,7 +19625,7 @@ snapshots:
       object-assign: 4.1.1
       typography-normalize: 0.16.19
 
-  ua-parser-js@1.0.41: {}
+  ua-parser-js@1.0.42: {}
 
   unbox-primitive@1.1.0:
     dependencies:
