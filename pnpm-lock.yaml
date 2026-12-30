@@ -70,7 +70,7 @@ importers:
         version: 5.16.0(@types/react@19.2.14)(gatsby@5.16.1(babel-eslint@10.1.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1))(clean-css@5.3.3)(csso@4.2.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@6.0.2))(graphql@16.13.2)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       gatsby-transformer-json:
         specifier: latest
-        version: 5.16.0(gatsby@5.16.1(babel-eslint@10.1.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1))(clean-css@5.3.3)(csso@4.2.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@6.0.2))
+        version: 5.16.1(gatsby@5.16.1(babel-eslint@10.1.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1))(clean-css@5.3.3)(csso@4.2.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@6.0.2))
       gatsby-transformer-remark:
         specifier: ^6.16.0
         version: 6.16.0(gatsby@5.16.1(babel-eslint@10.1.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1))(clean-css@5.3.3)(csso@4.2.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@6.0.2))(supports-color@8.1.1)
@@ -82,7 +82,7 @@ importers:
         version: 1.2.1(prop-types@15.8.1)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       js-yaml:
         specifier: latest
-        version: 5.5.0
+        version: 5.6.2
       opencode-ai:
         specifier: ^1.15.3
         version: 1.15.3
@@ -142,8 +142,8 @@ importers:
         specifier: ^3.8.1
         version: 3.8.2
       rimraf:
-        specifier: ^6.1.3
-        version: 6.1.3
+        specifier: ^6.1.7
+        version: 6.1.7
     optionalDependencies:
       sharp:
         specifier: ^0.35.5
@@ -1406,6 +1406,9 @@ packages:
     engines: {node: '>=20.9.0'}
     cpu: [x64]
     os: [win32]
+
+  '@isaacs/nonrecursive-glob-match@1.1.14':
+    resolution: {integrity: sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -2855,9 +2858,9 @@ packages:
   brace-expansion@2.1.1:
     resolution: {integrity: sha512-WR1cURNjuvBLMZBMbqM0UoE+WAfdUcEV1ccD8PVBVOI+Z3ND4+SZbN8RsfT2bMuG1qwz5RFvPukSZm5fF2D5eA==}
 
-  brace-expansion@5.0.5:
-    resolution: {integrity: sha512-VZznLgtwhn+Mact9tfiwx64fA9erHH/MCXEUfB/0bX/6Fz6ny5EGTXYltMocqg4xFAQZtnO3DHWWXi8RiuN7cQ==}
-    engines: {node: 18 || 20 || >=22}
+  brace-expansion@5.1.6:
+    resolution: {integrity: sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==}
+    engines: {node: 20 || >=22}
 
   braces@3.0.3:
     resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
@@ -4726,8 +4729,8 @@ packages:
     peerDependencies:
       gatsby: ^5.0.0-next
 
-  gatsby-transformer-json@5.16.0:
-    resolution: {integrity: sha512-CccjD7w7rNtChl2WhulMKEKrMawhP+yk2M3Pl9wP5m/o9hD1uey91L1U8mzryzxyV2A+Tp2H3/AgxuXp9NE7GQ==}
+  gatsby-transformer-json@5.16.1:
+    resolution: {integrity: sha512-/Ck5F98BLX7jQLwLs1JRojVd+N2EFtlB4l3gqZq3SqiIPwQab4vfbY2TB7PQLT3W4mDJ2dETveCkZDr5MAGQEQ==}
     engines: {node: '>=18.0.0 <26'}
     peerDependencies:
       gatsby: ^5.0.0-next
@@ -4817,9 +4820,9 @@ packages:
   glob-to-regexp@0.4.1:
     resolution: {integrity: sha512-lkX1HJXwyMcprw/5YUZc2s7DrpAiHB21/V+E1rHUrVNokkvB6bqMzT0VfV6/86ZNabt1k14YOIaT7nDvOX3Iiw==}
 
-  glob@13.0.6:
-    resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
-    engines: {node: 18 || 20 || >=22}
+  glob@15.0.20:
+    resolution: {integrity: sha512-zbhDoU5polLwHCs+HMtGxj9JmcOtIu/hZu1nJ2l5HPpG/63m5/RN+hxbbrkQ482YYTgcOLiU0XL8tTuHACVrzQ==}
+    engines: {node: 20 || >=22}
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
@@ -5573,8 +5576,8 @@ packages:
     resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
     hasBin: true
 
-  js-yaml@5.5.0:
-    resolution: {integrity: sha512-paNr4LFIFPjeeSmwNYdrb8FafLLG/Cr2Af3GjbsHJ5CxIjH4r0c2emlmRdAtpPAieP1gRVzk6buBbVP5gBMGAg==}
+  js-yaml@5.6.2:
+    resolution: {integrity: sha512-sdRI1lX9CcF2TGbGBgpzy7A4+IBwOKVtasPmXuU/L/vrW2IJABgSUpsZu0+N1OoSSsIgarWLaFCR7VvqQv2/5w==}
     hasBin: true
 
   jsesc@3.1.0:
@@ -5809,10 +5812,6 @@ packages:
   lowercase-keys@3.0.0:
     resolution: {integrity: sha512-ozCC6gdQ+glXOQsveKD0YsDy8DSQFjDTz4zyzEHNV5+JP5D62LmfDZ6o1cycFx9ouG940M5dE8C8CTewdj2YWQ==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
-
-  lru-cache@11.3.5:
-    resolution: {integrity: sha512-NxVFwLAnrd9i7KUBxC4DrUhmgjzOs+1Qm50D3oF1/oL+r1NpZ4gA7xvG0/zJ8evR7zIKn4vLf7qTNduWFtCrRw==}
-    engines: {node: 20 || >=22}
 
   lru-cache@4.0.0:
     resolution: {integrity: sha512-WKhDkjlLwzE8jAQdQlsxLUQTPXLCKX/4cJk6s5AlRtJkDBk0IKH5O51bVDH61K9N4bhbbyvLM6EiOuE8ovApPA==}
@@ -6156,9 +6155,9 @@ packages:
     peerDependencies:
       webpack: ^4.4.0 || ^5.0.0
 
-  minimatch@10.2.5:
-    resolution: {integrity: sha512-MULkVLfKGYDFYejP07QOurDLLQpcjk7Fw+7jXS2R2czRQzR56yHRveU5NDJEOviH+hETZKSkIk5c+T23GjFUMg==}
-    engines: {node: 18 || 20 || >=22}
+  minimatch@11.0.31:
+    resolution: {integrity: sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==}
+    engines: {node: 20 || >=22}
 
   minimatch@3.0.5:
     resolution: {integrity: sha512-tUpxzX0VAzJHjLu0xUfFv1gwVp9ba3IOuRAVH2EGuRW8a5emA2FlACLqiT/lDVtS1W+TGNwqz3sWaNyLgDJWuw==}
@@ -6175,10 +6174,6 @@ packages:
 
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
-
-  minipass@7.1.3:
-    resolution: {integrity: sha512-tEBHqDnIoM/1rXME1zgka9g6Q2lcoCkxHLuc7ODJ5BxbP5d4c2Z5cGgtXAku59200Cx7diuHTOYfSBD8n6mm8A==}
-    engines: {node: '>=16 || 14 >=14.17'}
 
   mitt@1.2.0:
     resolution: {integrity: sha512-r6lj77KlwqLhIUku9UWYes7KJtsczvolZkzp8hbaDPPaE24OmWl5s539Mytlj22siEQKosZ26qCBgda2PKwoJw==}
@@ -6651,9 +6646,9 @@ packages:
     resolution: {integrity: sha512-QLcPegTHF11axjfojBIoDygmS2E3Lf+8+jI6wOVmNVenrKSo3mFdSGiIgdSHenczw3wPtlVMQaFVwGmM7BJdtg==}
     engines: {node: '>=0.10.0'}
 
-  path-scurry@2.0.2:
-    resolution: {integrity: sha512-3O/iVVsJAPsOnpwWIeD+d6z/7PmqApyQePUtCndjatj/9I5LylHvt5qluFaBT3I5h3r1ejfR056c+FCv+NnNXg==}
-    engines: {node: 18 || 20 || >=22}
+  path-scurry@4.1.8:
+    resolution: {integrity: sha512-Mv6fY5Eyc8PaF4BzBYbAWaTzpcF8nEzFF9O6hRVuiPI7TdJg5HYVtqgkilP8HbGAHpfHzI5jtlaB8GDKFMAr3Q==}
+    engines: {node: 20 || >=22}
 
   path-to-regexp@0.1.12:
     resolution: {integrity: sha512-RA1GjUVMnvYFxuqovrEqZoxxW5NUZqbwKtYz/Tt7nXerk0LbLblQmrsgdeOxV5SFHf0UDggjS/bSeOZwt1pmEQ==}
@@ -7580,8 +7575,8 @@ packages:
     deprecated: Rimraf versions prior to v4 are no longer supported
     hasBin: true
 
-  rimraf@6.1.3:
-    resolution: {integrity: sha512-LKg+Cr2ZF61fkcaK1UdkH2yEBBKnYjTyWzTJT6KNPcSPaiT7HSdhtMXQuN5wkTX0Xu72KQ1l8S42rlmexS2hSA==}
+  rimraf@6.1.7:
+    resolution: {integrity: sha512-8teZyUZp1sTo/leSqn0t5ok9SxRS7Lxrdsu5J0fwu5jw4kOyzYV1LOAkO+CqmEuwvVxJPBwYsq2FCM3SiehO3w==}
     engines: {node: 20 || >=22}
     hasBin: true
 
@@ -10576,6 +10571,8 @@ snapshots:
   '@img/sharp-win32-x64@0.35.5':
     optional: true
 
+  '@isaacs/nonrecursive-glob-match@1.1.14': {}
+
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
       '@jridgewell/sourcemap-codec': 1.5.5
@@ -12319,7 +12316,7 @@ snapshots:
     dependencies:
       balanced-match: 1.0.2
 
-  brace-expansion@5.0.5:
+  brace-expansion@5.1.6:
     dependencies:
       balanced-match: 4.0.4
 
@@ -15020,7 +15017,7 @@ snapshots:
       - react-dom
       - subscriptions-transport-ws
 
-  gatsby-transformer-json@5.16.0(gatsby@5.16.1(babel-eslint@10.1.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1))(clean-css@5.3.3)(csso@4.2.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@6.0.2)):
+  gatsby-transformer-json@5.16.1(gatsby@5.16.1(babel-eslint@10.1.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1))(clean-css@5.3.3)(csso@4.2.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@6.0.2)):
     dependencies:
       '@babel/runtime': 7.29.2
       bluebird: 3.7.2
@@ -15346,11 +15343,10 @@ snapshots:
 
   glob-to-regexp@0.4.1: {}
 
-  glob@13.0.6:
+  glob@15.0.20:
     dependencies:
-      minimatch: 10.2.5
-      minipass: 7.1.3
-      path-scurry: 2.0.2
+      minimatch: 11.0.31
+      path-scurry: 4.1.8
 
   glob@7.2.3:
     dependencies:
@@ -16182,7 +16178,7 @@ snapshots:
     dependencies:
       argparse: 2.0.1
 
-  js-yaml@5.5.0:
+  js-yaml@5.6.2:
     dependencies:
       argparse: 3.0.4
 
@@ -16407,8 +16403,6 @@ snapshots:
   lowercase-keys@2.0.0: {}
 
   lowercase-keys@3.0.0: {}
-
-  lru-cache@11.3.5: {}
 
   lru-cache@4.0.0:
     dependencies:
@@ -16969,9 +16963,10 @@ snapshots:
       webpack: 5.98.0
       webpack-sources: 1.4.3
 
-  minimatch@10.2.5:
+  minimatch@11.0.31:
     dependencies:
-      brace-expansion: 5.0.5
+      '@isaacs/nonrecursive-glob-match': 1.1.14
+      brace-expansion: 5.1.6
 
   minimatch@3.0.5:
     dependencies:
@@ -16990,8 +16985,6 @@ snapshots:
       brace-expansion: 2.1.1
 
   minimist@1.2.8: {}
-
-  minipass@7.1.3: {}
 
   mitt@1.2.0: {}
 
@@ -17487,10 +17480,7 @@ snapshots:
     dependencies:
       path-root-regex: 0.1.2
 
-  path-scurry@2.0.2:
-    dependencies:
-      lru-cache: 11.3.5
-      minipass: 7.1.3
+  path-scurry@4.1.8: {}
 
   path-to-regexp@0.1.12: {}
 
@@ -18612,9 +18602,9 @@ snapshots:
     dependencies:
       glob: 7.2.3
 
-  rimraf@6.1.3:
+  rimraf@6.1.7:
     dependencies:
-      glob: 13.0.6
+      glob: 15.0.20
       package-json-from-dist: 1.0.1
 
   run-async@2.4.1: {}
